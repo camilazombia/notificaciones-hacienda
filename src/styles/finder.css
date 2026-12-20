@@ -1,0 +1,98 @@
+﻿.finder {background:#fafafd}
+.finder .public-ribbon>div,.finder .gov-bottom>div {max-width:1240px;width:calc(100% - 2 * var(--gutter))}
+.finder>header {border-bottom:6px solid #c71909}
+.finder-header,.finder-header nav,.find-actions,.modes span,.pdf-list li,.download-note {display:flex;align-items:center}
+.finder-header {max-width:1282px;margin:auto;width:calc(100% - 48px);justify-content:space-between;min-height:104px;font:20px var(--display)}
+.finder-header img {width:230px;mix-blend-mode:multiply}
+.finder-header nav {gap:24px}
+.finder-header a,.find-actions button,.pdf-list footer button {text-transform:uppercase;letter-spacing:.1em;font:500 16px/20px "Work Sans Variable",sans-serif;border:2px solid;border-radius:30px;text-decoration:none;padding:7px 14px;color:#d11a0b}
+.finder-header a:last-child,.find-actions button:last-child {background:var(--primary);color:white;border-color:var(--primary)}
+.finder-header strong {margin-right:40px}
+.finder .public-content {max-width:1040px;padding:58px 0 61px;font:16px/30px var(--display)}
+.finder h1 {font-size:clamp(27px,3vw,36px);line-height:45px;color:var(--primary-dark);letter-spacing:0;margin-bottom:14px}
+.finder main p {line-height:30px;margin-bottom:16px}
+.finder .public-footer {background:linear-gradient(transparent 345px,#ebaa23 345px)}
+.modes,.search-fields {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.modes a,.finder .search-panel {background:white;border:1px solid #e2edff;border-radius:16px}
+.modes a {position:relative;padding:14px 15px;min-height:149px;display:flex;flex-direction:column;justify-content:center;text-decoration:none;color:inherit;font:14px/17px var(--display)}
+.modes a:hover,.modes [aria-current] {background:#edf3fc;border-color:var(--primary)}
+.modes span {justify-content:space-between;align-items:flex-start}
+.modes span i,.modes b {background:var(--tint);color:var(--primary);font-weight:600;padding:6px 8px;border-radius:20px}
+.modes span i {display:grid;place-items:center;width:34px;height:34px;font-size:16px;color:var(--primary-dark);border-radius:8px}
+.modes strong {font-size:16px;line-height:20px;margin:8px 0 4px;color:black}
+.modes .bi-check-circle-fill {position:absolute;right:-7px;top:-5px;color:var(--primary);font-size:24px;line-height:1;background:white;border-radius:50%}
+.finder .search-panel {margin-top:16px;padding:23px 23px 27px}
+.search-panel h2 {font-size:20px;line-height:30px;color:var(--primary-dark);margin-bottom:4px}
+.search-fields {gap:12px;font:14px/20px "Work Sans Variable",sans-serif}
+.search-fields:where(:not(:has(> :nth-child(4)))) {grid-template-columns:repeat(3,minmax(0,1fr))}
+.search-fields .field {gap:5px}
+.search-fields .field>span,.search-fields legend {font:400 14px/20px "Work Sans Variable",sans-serif;margin:0}
+.search-fields legend {float:none;margin-bottom:5px;letter-spacing:-.15px;font-size:13.8px}
+.search-fields legend span {color:#888}
+.search-fields input,.search-fields select,.search-fields summary {height:40px;background:white;border:1px solid #b7b7b7;border-radius:4px;font:14px "Work Sans Variable",sans-serif;width:100%;min-width:0;padding:0 9px;color:inherit;text-overflow:ellipsis}
+.search-fields select {padding-left:15px}
+@supports (appearance:base-select) {
+ .search-fields select,.search-fields select::picker(select) {appearance:base-select}
+ .search-fields select::picker(select) {border:1px solid var(--primary);margin-top:4px}
+ .search-fields option {padding:12px 16px;font:14px "Work Sans Variable",sans-serif}
+ .search-fields option::checkmark {display:none}
+}
+.search-range details {position:relative}
+.search-range summary {display:flex;justify-content:space-between;align-items:center;color:#777}
+.date-pair {position:absolute;padding:12px;right:0;top:44px;width:100%;background:white;box-shadow:var(--shadow);z-index:2}
+.date-pair label {display:block}
+.find-actions {justify-content:flex-end;gap:14px;margin-top:20px}
+.find-actions button {color:var(--primary);background:none;border-color:transparent;padding-block:11px}
+.find-actions button:last-child {min-width:209px;font-weight:700}
+.find-actions button:hover,.finder-header a:hover,.pdf-list button:hover,.public-table button:hover {text-decoration:underline}
+.public-results {margin-top:44px}
+.public-results h2 {font-size:24px;line-height:30px;margin-bottom:18px}
+.public-results .table-frame {border-radius:8px;border-color:#ddd}
+.public-table.table th,.public-table.table td {font:14px "Work Sans Variable",sans-serif;height:44px;padding:10px 16px}
+.public-table.table td {height:62px;background:#fafafd;color:inherit}
+.public-table.table th:first-child {width:100px}
+.public-table.table th:nth-child(2) {width:37%}
+.public-table.table th:last-child {width:18%}
+.public-table td span {background:#ededed;border-radius:20px;padding:6px 10px}
+.public-table button,.pdf-list button {border:0;color:var(--primary);letter-spacing:.1em;background:none;padding:0}
+.public-table a {display:block}
+.pdf-list {width:min(94vw,725px);border-radius:5px;color:#4b4b4b}
+.pdf-list::backdrop {background:#0008;backdrop-filter:blur(4px)}
+.pdf-list header,.pdf-list footer {padding:24px;min-height:95px;border-color:#eee}
+.pdf-list h2,.pdf-list header button {font:700 20px var(--display);color:var(--primary)}
+.pdf-body {padding:30px 24px;font:16px/20px "Work Sans Variable",sans-serif}
+.pdf-list .pdf-body p {max-width:450px;line-height:20px;margin-bottom:32px}
+.pdf-list ul {padding:0;margin:0;list-style:none;border:1px solid var(--line);border-radius:8px}
+.pdf-list li {min-height:68px;padding:10px;gap:12px;font:14px/18px var(--display)}
+.pdf-list li+li {border-top:1px solid var(--line)}
+.pdf-list li i {color:var(--primary-dark);font-size:20px}
+.pdf-list li strong {flex:1;overflow-wrap:anywhere}
+.pdf-list li span {display:block;color:#888}
+.pdf-list li button {padding:10px}
+.pdf-list footer button {color:var(--primary);border-width:1px}
+.download-note {position:fixed;bottom:16px;right:16px;z-index:1100;max-width:calc(100% - 32px);gap:10px;min-height:72px;padding:16px 22px;color:#08674f;background:#d1e7dd;border:1px solid;border-radius:3px;font:700 16px "Montserrat Variable",sans-serif}
+.download-note.failed {color:#b20029;background:#f8d7da}
+.download-note i {font-size:24px}
+@media(max-width:1100px){
+ .finder-header {flex-wrap:wrap;justify-content:center;gap:16px;padding:12px 0}
+ .finder-header strong {margin:0}
+ .finder-header img {width:175px}
+ .finder .modes,.finder .search-fields {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+ .finder-header nav,.find-actions {flex-wrap:wrap;gap:6px;justify-content:center}
+ .finder-header a {font-size:12px;padding:6px;letter-spacing:.04em}
+ .finder .public-content {padding-block:28px}
+ .finder .search-fields {grid-template-columns:minmax(0,1fr)}
+ .finder .search-panel {padding:16px}
+ .finder .modes {gap:10px}
+ .modes a {padding:10px;font-size:12px}
+ .modes strong {font-size:14px}
+ .modes span i {width:26px;height:26px;padding:4px}
+ .pdf-list li {flex-wrap:wrap;gap:6px}
+ .pdf-list li strong {flex-basis:80%}
+ .pdf-body {padding:16px}
+}
+@media(max-width:370px){.finder .modes {grid-template-columns:1fr}}
+
+

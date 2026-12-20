@@ -1,0 +1,115 @@
+﻿.tax-cards {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin-top:1.55rem}
+.tax-cards a {min-height:155px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.7rem;text-align:center;text-decoration:none;border:1px solid var(--line);border-radius:var(--radius);background:#f2f8fc;color:var(--primary-dark);padding:.7rem}
+.tax-cards a:hover {background:var(--tint)}
+.tax-cards i {font-size:1.65rem;color:var(--primary)}
+@media(max-width:780px) {.public-intro {grid-template-columns:minmax(0,1fr)}.share {max-width:315px}.tax-cards {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px) {.search-fields,.info-layout {grid-template-columns:minmax(0,1fr)}.date-pair.fields {grid-template-columns:repeat(2,minmax(0,1fr))}.search-range details > .date-pair {width:100%;min-width:0}.tax-cards a {min-height:128px}}
+
+.public-shell {
+  --primary:#3266cc;--primary-dark:#004984;--line:#d7e4fb;--tint:#e6effd;
+  --display:"Montserrat Variable",sans-serif;
+  color:#4b4b4b;font-family:"Work Sans Variable",sans-serif;
+}
+.public-width,.public-header,.public-ribbon>div {width:min(1080px,calc(100% - 2 * var(--gutter)));margin:auto}
+.public-header,.public-ribbon>div {max-width:1110px;width:calc(100% - 2 * var(--gutter));display:flex;align-items:center;justify-content:space-between;gap:14px}
+.public-ribbon,.campaign,.gov-bottom {background:#3366c9;color:white}
+.public-ribbon>div {min-height:48px;font:18px var(--display)}
+.public-ribbon a {color:white}
+.public-ribbon a:first-of-type {font:12px "Work Sans Variable",sans-serif;margin-right:auto}
+.public-header {min-height:104px}
+.public-header a {display:flex;align-items:center;text-decoration:none;color:inherit;gap:56px;font:700 20px var(--display)}
+.public-header a:first-child img {width:275px}
+.public-header a:last-child {color:#d52210;gap:12px}
+.public-header a:last-child img {width:48px}
+.public-header span,.category-links .btn,.query-card a {font:500 16px/20px "Work Sans Variable",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.public-header span,.category-links .btn {border:2px solid;border-radius:40px;padding:7px 14px}
+.district-menu {max-width:1140px;margin:auto;display:grid;grid-template-columns:69fr 256fr 180fr 110fr 180fr 192fr 153fr}
+.district-menu a {background:#ededed;color:inherit;display:grid;place-items:center;text-align:center;min-height:70px;padding:6px 12px;line-height:22px;text-decoration:none}
+.district-menu a:first-child,.district-menu a:hover {background:#e2e2e2}
+.district-menu a:last-child {background:#ad1025;color:white;font:700 14px var(--display)}
+.campaign {border-top:6px solid #cf1706;font-size:14px;font-weight:600;text-align:center;padding:10px;line-height:20px}
+.public-content {padding:56px 0 114px}
+.public-shell .crumbs {font-size:12px;line-height:20px;gap:8px;margin-bottom:32px;color:#005298}
+.public-shell .crumbs a {text-decoration:none;color:inherit}
+.public-shell .crumbs i {font-size:16px;margin-right:6px;vertical-align:middle;line-height:1}
+.public-shell .crumbs > :not(:last-child)::after {content:">";padding-left:8px}
+.public-intro {display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:48px;align-items:start}
+.public-copy h1 {font:700 clamp(26px,3vw,32px)/1.5 var(--display);letter-spacing:normal;color:var(--primary-dark);margin-bottom:18px}
+.public-copy>p {font-size:14px;line-height:1.6;margin-bottom:22px}
+.category-links {display:flex;gap:24px;flex-wrap:wrap;margin-top:23px}
+.category-links .btn {background:var(--primary);border-color:var(--primary);color:white}
+.category-links .btn:hover,.share-links :hover i {background:var(--primary-dark);border-color:var(--primary-dark)}
+.share {border:1px solid #dfdfdf;border-radius:8px;padding:19px 14px 17px}
+.share h2 {font:600 14px/20px var(--display);color:#002c68;margin:0 5px 16px}
+.share-links {display:flex;justify-content:space-between;flex-wrap:wrap}
+.share-links a,.share-links button {border:none;background:none;color:inherit;display:grid;justify-items:center;text-decoration:none;font-size:10px;gap:3px;padding:0}
+.share-links i {background:var(--primary);color:white;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-size:16px}
+.share>span {font-size:12px}
+.info-layout {display:grid;grid-template-columns:30.16% minmax(0,1fr);gap:17px;margin:23px 4px 8px 2px;font:14px/19.37px "Inter Variable",sans-serif}
+.info-layout nav {align-self:start;border-radius:4px;overflow:hidden}
+.info-layout button {display:flex;align-items:center;justify-content:space-between;width:100%;gap:8px;text-align:left;padding:5px 18px 5px 14px;background:white;border:1px solid var(--line);min-height:53px;color:#005896}
+.info-layout button::after {content:"";width:10px;height:10px;flex:none;border:solid currentColor;border-width:3px 3px 0 0;transform:rotate(45deg)}
+.info-layout button:hover {background:var(--tint)}
+.info-layout button[aria-pressed=true] {background:#00518a;color:white;border-color:#00518a}
+.info-layout button[aria-pressed=true]::after {transform:rotate(225deg)}
+.info-layout button:focus-visible {outline-offset:-4px}
+.info-detail {padding:16px;background:var(--tint);border-left:5px solid var(--primary-dark);color:#686868;margin-bottom:16px}
+.info-detail h2 {font-size:inherit;line-height:inherit;margin-bottom:19.25px}
+.info-detail p {line-height:inherit;margin:0}
+.query-card {padding:24px 24px 30px;background:#f0f5fd;border:1px solid var(--line);border-radius:8px;font:16px/26px "Work Sans Variable",sans-serif}
+.query-card h2 {font-size:18px;line-height:24px;margin-bottom:8px}
+.query-card p {line-height:26px;margin-bottom:14px}
+.query-card.facturacion h2 {font-size:20px}
+.query-card.facturacion p {font-size:18px}
+.query-card a {color:var(--primary);text-decoration:none}
+.query-card a:hover,.public-shell .crumbs a:hover,.district-menu a:hover {text-decoration:underline}
+.public-footer {background:linear-gradient(white 345px,#ebaa23 345px);font:16px/30px var(--display)}
+.contact {background:white;box-shadow:0 0 0 2px #e5efff;border-radius:14px;padding:62px 58px 55px;overflow-wrap:anywhere}
+.contact h2,.contact h3,.contact .social a,.contact .legal a {color:#b41125}
+.contact h2 {font-size:24px;margin-bottom:6px}
+.contact h3 {font-size:20px;margin:24px 0 10px}
+.nit {font-size:18px}
+.seals {float:right;width:210px;display:grid;gap:24px}
+.seals img {width:100%}
+.contact a {color:var(--primary)}
+.channels {font-weight:700;margin:21px 0 30px}
+.social,.legal {display:flex;gap:12px 22px;flex-wrap:wrap;margin-top:20px}
+.social {justify-content:space-between;font:16px/30px "Work Sans Variable",sans-serif;column-gap:10px}
+.social i {font-size:25px;vertical-align:middle;margin-right:10px}
+.legal {font-size:12px;font-weight:700;margin:14px 6px 0}
+.gov-bottom {margin-top:40px}
+.gov-bottom>div {display:flex;align-items:center;height:80px}
+.gov-bottom img:first-child {width:58px}
+.gov-bottom img:last-child {width:184px;border-left:1px solid white;padding:9px 0 9px 19px;margin-left:19px}
+@media(max-width:1050px){
+ .public-intro {gap:24px;grid-template-columns:minmax(0,1fr) 245px}
+ .public-header a {gap:20px;font-size:16px}
+ .public-header a:first-child img {width:200px}
+ .district-menu a {font-size:14px;padding:6px}
+ .info-layout {grid-template-columns:190px minmax(0,1fr)}
+ .contact {padding:36px}
+}
+@media(max-width:900px){
+ .public-intro {grid-template-columns:minmax(0,1fr)}
+ .share {max-width:280px}
+ .district-menu {display:flex;overflow:auto}
+ .district-menu a {flex:none;max-width:200px;min-height:56px;padding:8px 14px}
+ .public-header a:first-child {flex-direction:column;gap:4px}
+ .public-content {padding:32px 0 60px}
+ .seals {float:none;display:flex;width:auto;margin-bottom:24px}
+ .seals img {width:min(44%,200px);object-fit:contain}
+}
+@media(max-width:600px){
+ .public-ribbon>div {font-size:12px;gap:6px}
+ .public-ribbon img {width:90px}
+ .public-ribbon a:first-of-type {max-width:90px}
+ .public-header {flex-direction:column;padding:14px 0}
+ .public-header a:last-child img {width:30px}
+ .public-header span,.category-links .btn {font-size:13px;letter-spacing:.06em}
+ .info-layout {grid-template-columns:minmax(0,1fr);margin-inline:0}
+ .category-links {gap:12px}
+ .contact {padding:24px 16px;font-size:14px;line-height:24px}
+ .legal {gap:10px}
+}
+
+
