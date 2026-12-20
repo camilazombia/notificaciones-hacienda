@@ -13,7 +13,7 @@ function EditRoute() {
   const {id} = useParams();
   return <EditNotification key={id} id={id!}/>;
 }
-const createRouter = location.pathname.startsWith('/dist/') ? createHashRouter : createBrowserRouter;
+const createRouter = import.meta.env.PROD ? createHashRouter : createBrowserRouter;
 export const router = createRouter([{element:<><Outlet/><ScrollRestoration/></>,children:[
   {index:true,element:<Home/>},
   {path:'admin',element:<AdminLayout/>,children:[

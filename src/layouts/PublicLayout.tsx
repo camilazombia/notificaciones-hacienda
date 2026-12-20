@@ -5,7 +5,7 @@ import '@fontsource-variable/work-sans/index.css';
 import '@fontsource-variable/montserrat/index.css';
 import '@fontsource-variable/inter/index.css';
 
-const identity = location.pathname.startsWith("/dist/") ? "/dist/identidad/" : "/identidad/";
+const identity = import.meta.env.BASE_URL + 'identidad/';
 const site = 'https://www.haciendabogota.gov.co/es/';
 const policy = site+'sdh/politica-de-tratamiento-de-datos-personales-y-condiciones-de-uso-de-la-sede-electronica-de-la';
 const channels = [
